@@ -9,7 +9,7 @@
   --grid: rgba(238, 233, 220, 0.035);
   --accent: #d7a967;
   --accent-soft: #2d281f;
-  --selection-background: #f0dfc0;
+  --selection-background: rgba(217, 200, 169, 0.72);
   --selection-foreground: #111211;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
