@@ -9,12 +9,18 @@
   --grid: rgba(238, 233, 220, 0.035);
   --accent: #d7a967;
   --accent-soft: #2d281f;
+  --selection-background: #f0dfc0;
+  --selection-foreground: #111211;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --mono: "DM Mono", monospace;
 }
 * {
   box-sizing: border-box;
+}
+::selection {
+  color: var(--selection-foreground);
+  background: var(--selection-background);
 }
 html {
   scroll-behavior: smooth;
@@ -1261,6 +1267,8 @@ button:focus-visible,
   --grid: rgba(41, 38, 31, 0.04);
   --accent: #81551f;
   --accent-soft: #efe5d6;
+  --selection-background: #e6dccb;
+  --selection-foreground: #29261f;
   --accent-rgb: 129, 85, 31;
   --soft-ink: #4c4941;
   --tag-ink: #4c4941;
