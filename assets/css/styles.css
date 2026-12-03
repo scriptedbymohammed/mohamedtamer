@@ -42,6 +42,53 @@ html {
   transform: scaleX(0);
   transform-origin: left center;
 }
+.lens-ruler {
+  position: fixed;
+  z-index: 100;
+  left: 16px;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.lens-ruler__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 10px;
+  pointer-events: none;
+}
+.lens-ruler__tick {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #d4a762;
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    width 100ms linear,
+    height 100ms linear,
+    opacity 100ms linear;
+}
+.lens-ruler__tick:focus-visible {
+  outline: 1px solid #d4a762;
+  outline-offset: 3px;
+}
+.lens-ruler__label {
+  color: #d4a762;
+  font: 500 11px/1 var(--mono);
+  pointer-events: none;
+  transition: opacity 100ms linear;
+}
+@media (max-width: 767.98px) {
+  .lens-ruler {
+    display: none;
+  }
+}
 body {
   margin: 0;
   background: var(--paper);
@@ -729,6 +776,12 @@ button:focus-visible,
   html {
     scroll-behavior: auto;
   }
+
+  .lens-ruler__tick,
+  .lens-ruler__label {
+    transition: none;
+  }
+
   .slide-img img {
     transition: none;
   }
