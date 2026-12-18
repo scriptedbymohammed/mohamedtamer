@@ -106,11 +106,6 @@ body {
   background-size: 38px 38px;
   z-index: -1;
 }
-.shell {
-  max-width: 1160px;
-  margin: auto;
-  padding: 0 42px;
-}
 /* Header and navigation */
 .site-header {
   display: flex;
@@ -521,9 +516,6 @@ footer {
 }
 /* Responsive layout */
 @media (max-width: 760px) {
-  .shell {
-    padding: 0 20px;
-  }
   .site-header {
     display: block;
     padding-top: 28px;
@@ -1810,6 +1802,78 @@ body {
   transform: translateY(-2px);
 }
 
+.back-to-top {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 101;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent);
+  font: 600 24px/1 var(--sans);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.15s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    visibility 0.2s ease;
+}
+
+.back-to-top::before,
+.back-to-top::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+
+.back-to-top::before {
+  top: 0;
+  left: 100%;
+  width: 8px;
+  height: 100%;
+  background: var(--ink);
+  transform: skewY(45deg);
+  transform-origin: left top;
+}
+
+.back-to-top::after {
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: var(--muted);
+  transform: skewX(45deg);
+  transform-origin: left top;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transform: none;
+}
+
+.back-to-top.show:hover,
+.back-to-top.show:focus-visible {
+  background: var(--accent);
+  color: var(--paper);
+  transform: translate(-2px, -2px);
+}
+
+.back-to-top.show:active {
+  transform: translate(4px, 4px);
+}
+
 @media (max-width: 360px) {
   .site-header nav {
     gap: 12px;
@@ -1843,6 +1907,14 @@ body {
 
   .technology-card,
   .technology-card:hover {
+    transform: none;
+    transition: none;
+  }
+
+  .back-to-top,
+  .back-to-top.show:hover,
+  .back-to-top.show:focus-visible,
+  .back-to-top.show:active {
     transform: none;
     transition: none;
   }
