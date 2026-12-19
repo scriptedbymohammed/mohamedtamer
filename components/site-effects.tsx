@@ -234,8 +234,8 @@ export default function SiteEffects() {
     let cursorY = 0;
     const animateCursor = () => {
       cursorFrame = 0;
-      cursorX += (cursorTargetX - cursorX) * 0.18;
-      cursorY += (cursorTargetY - cursorY) * 0.18;
+      cursorX += (cursorTargetX - cursorX) * 0.14;
+      cursorY += (cursorTargetY - cursorY) * 0.14;
       cursor?.style.setProperty(
         "transform",
         `translate3d(${cursorX}px, ${cursorY}px, 0)`,
