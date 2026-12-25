@@ -38,7 +38,7 @@ export const projects: Project[] = [
       "Clean layout built only from core CSS fundamentals: float, clear, inline-block, box-sizing: border-box, and reusable classes, with Kanit typography.",
     audience:
       "Recruiters and hiring managers looking for a quick snapshot of my background, skills, and experience.",
-    image: "/assets/images/portfolio-page.png",
+    image: "/assets/images/projects/portfolio-page.png",
     imageAlt: "Screenshot of the Personal Profile Page",
     demoUrl: "https://portfoliopage-ruby-sigma.vercel.app",
     sourceUrl: "https://github.com/scriptedbymohammed/portfolioPage",
@@ -67,10 +67,37 @@ export const projects: Project[] = [
       "A reusable row, item and inner card system with percentage widths, so the same pattern builds the hero, features, reviews and products sections consistently.",
     audience:
       "Shoppers comparing drones, and a practice project for e-commerce landing page design.",
-    image: "/assets/images/dji-mavic-landing.png",
+    image: "/assets/images/projects/dji-mavic-landing.png",
     imageAlt: "Screenshot of the DJI Mavic 4 Pro landing page",
     demoUrl: "https://djimavic4pro.vercel.app/",
     sourceUrl: "https://github.com/scriptedbymohammed/DJI_Mavic_4_Pro",
+    previewOnly: false,
+  },
+  {
+    id: "ux-review",
+    title: "The UX Review",
+    year: "2026",
+    type: "Static website",
+    description:
+      "A responsive neubrutalist blog landing page for raw opinions on technology, design, and digital culture, built with HTML and CSS.",
+    tags: ["HTML5", "CSS3", "Responsive Design", "Neubrutalism", "Font Awesome", "Google Fonts"],
+    overview:
+      "The UX Review is a brutalist-style blog landing page with a bold hero section, latest article cards, trending topics and categories, author profiles, community testimonials, a newsletter section, and a footer. It adapts to desktop, tablet, and mobile screens.",
+    plannedFeatures: [
+      "Fixed navigation with smooth links between page sections",
+      "Article cards with metadata and reactions",
+      "Trending topics and category lists",
+      "Author profile cards and community testimonials",
+      "Responsive layouts for desktop, tablet, and mobile",
+    ],
+    designFocus:
+      "A bold neubrutalist visual style that combines strong typography, black borders, hard box shadows, and featured illustrations.",
+    audience:
+      "Readers interested in technology, design, and digital culture.",
+    image: "/assets/images/projects/ux-review.png",
+    imageAlt: "Screenshot of The UX Review landing page",
+    demoUrl: "https://theuxreview-gray.vercel.app/",
+    sourceUrl: "https://github.com/scriptedbymohammed/The_UX_Review", 
     previewOnly: false,
   },
 ];
